@@ -25,7 +25,6 @@ description: "Dokumentasi CSS max-width untuk tata letak responsif beserta 5 con
 ## Example
 
 ### code snipet 1
-Membatasi kontainer halaman agar nyaman dibaca dan berada di tengah.
 
 ```css
 .container {
@@ -36,7 +35,6 @@ Membatasi kontainer halaman agar nyaman dibaca dan berada di tengah.
 ```
 
 ### code snipet 2
-Membuat gambar responsif agar tidak meluap dari lebar pembungkusnya.
 
 ```css
 img {
@@ -46,7 +44,6 @@ img {
 ```
 
 ### code snipet 3
-Membatasi panjang baris teks artikel agar mudah dibaca (sekitar 65 karakter).
 
 ```css
 .article-body {
@@ -55,7 +52,6 @@ Membatasi panjang baris teks artikel agar mudah dibaca (sekitar 65 karakter).
 ```
 
 ### code snipet 4
-Mengombinasikan `min-width` dan `max-width` untuk rentang ukuran panel.
 
 ```css
 .sidebar {
@@ -65,7 +61,6 @@ Mengombinasikan `min-width` dan `max-width` untuk rentang ukuran panel.
 ```
 
 ### code snipet 5
-Menghapus batas lebar maksimum yang sebelumnya diterapkan.
 
 ```css
 .full-bleed {
