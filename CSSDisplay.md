@@ -37,7 +37,6 @@ Mengubah elemen menjadi `inline-block` agar bisa berdampingan sekaligus tetap me
 ```
 
 ### code snipet 2
-Menghapus elemen sepenuhnya dari alur tata letak (tidak memakan ruang di halaman).
 
 ```css
 .hidden-box {
@@ -46,7 +45,6 @@ Menghapus elemen sepenuhnya dari alur tata letak (tidak memakan ruang di halaman
 ```
 
 ### code snipet 3
-Menyembunyikan elemen secara visual dengan `visibility: hidden`, tetapi ruang kosongnya tetap dipertahankan.
 
 ```css
 .ghost-slot {
@@ -55,7 +53,6 @@ Menyembunyikan elemen secara visual dengan `visibility: hidden`, tetapi ruang ko
 ```
 
 ### code snipet 4
-Mengatur tata letak satu dimensi yang responsif menggunakan Flexbox.
 
 ```css
 .nav-bar {
@@ -66,7 +63,6 @@ Mengatur tata letak satu dimensi yang responsif menggunakan Flexbox.
 ```
 
 ### code snipet 5
-Mengatur tata letak dua dimensi menggunakan CSS Grid.
 
 ```css
 .card-grid {
